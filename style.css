@@ -1,0 +1,526 @@
+/* ================= Root Variables ================= */
+:root {
+  --font-body-family: "DM Sans", sans-serif;
+  --font-body-scale: 1.1;
+}
+
+/* Reset box-sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  max-width: 1650px;
+  margin: auto !important;
+}
+/* Optional basic reset */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Remove default margins */
+p,
+h1,
+h2,
+h3 {
+  margin: 0px;
+}
+
+/* ================= Body ================= */
+body {
+  padding: 0px 40px;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* ================= Hero Section ================= */
+.hero-section {
+  background-image: url("images/hero-section-images/hero-section-bg.webp"); /* Background image */
+  background-size: cover;
+  background-position: center;
+  height: 800px;
+  display: flex;
+  padding: 0 20px;
+  color: #000;
+  justify-content: end;
+}
+
+.hero-content {
+  max-width: 450px;
+  margin-right: 200px;
+  margin-top: 150px;
+  text-align: center;
+  min-width: 450px;
+}
+
+.hero-content img {
+  width: 250px;
+  margin: 20px auto;
+}
+
+.hero-content h3 {
+  font-weight: bold;
+  font-size: 29px;
+  margin: 0px 0px 5px 0px;
+  letter-spacing: 0.3px;
+  line-height: 37.7px;
+}
+
+/* ================= Responsive 1024px ================= */
+@media (max-width: 1024px) {
+  .hero-section {
+    height: 600px;
+    justify-content: center;
+    text-align: center;
+    padding: 0 10px;
+  }
+  .hero-content {
+    margin: 100px auto 0;
+    max-width: 350px;
+  }
+  .hero-content img {
+    width: 200px;
+  }
+}
+
+/* ================= Responsive 768px ================= */
+@media (max-width: 768px) {
+  .hero-section {
+    background: url(/images/hero-section-images/hero-section-bg-mob.webp)
+      no-repeat center / contain;
+    height: 600; /* Missing px - verify */
+    flex-direction: column;
+    justify-content: start;
+    padding: 40px 10px;
+  }
+  .hero-content {
+    margin: 50px auto;
+    text-align: left;
+  }
+  .hero-content img {
+    width: 150px;
+  }
+  .hero-content h3 {
+    font-size: 21px;
+  }
+  body {
+    padding: 0px 15px;
+  }
+}
+
+/* ================= Responsive 600px ================= */
+@media (max-width: 600px) {
+  .hero-content {
+    min-width: 350px !important;
+  }
+  .hero-content img {
+    width: 100% !important;
+    display: block;
+  }
+  .hero-content h3 {
+    line-height: 25px;
+  }
+}
+
+/* ================= Responsive 480px ================= */
+@media (max-width: 480px) {
+  .hero-content {
+    margin-top: 20px;
+    min-width: 100% !important;
+    padding: 0px 12px;
+  }
+}
+
+/* ================= Feature Section ================= */
+
+/* Feature Section Layout */
+.feature-section {
+  background: #fff;
+  color: #000;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* Main container holding all feature cards */
+.feature-container {
+  width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ================= Card Styles ================= */
+
+/* Base card styling */
+.card {
+  background-color: #f9f9fb;
+  border-radius: 15px;
+  padding: 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Flex-type feature card (used for single cards) */
+.feature-card-flex {
+  height: 300px;
+  align-content: center;
+}
+
+/* Two-column card layout */
+.feature-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Grid card dimensions */
+article.card.feature-card-grid {
+  padding: 50px 80px;
+  height: 350px;
+}
+
+/* Larger grid cards (processor + camera) */
+article.card.feature-card-grid.camera-feature,
+article.card.feature-card-grid.processor-feature {
+  height: 450px;
+}
+
+/* ================= Background Images ================= */
+
+/* Battery card */
+.battery-feature {
+  background: url(/images/feature-images/battery-feature.webp) no-repeat center /
+    cover;
+}
+
+/* Charging card */
+.charging-feature {
+  background: url(/images/feature-images/charging-feature.webp) no-repeat center /
+    cover;
+  justify-items: end !important;
+  height: 250px;
+  padding: 50px;
+}
+
+/* Design card */
+.design-feature {
+  background: url(/images/feature-images/design-feature.webp) no-repeat center /
+    cover;
+}
+
+/* Display card */
+.display-feature {
+  background: url(/images/feature-images/display-feature.webp) no-repeat center /
+    cover;
+}
+
+/* Camera card */
+.camera-feature {
+  background: url(/images/feature-images/camera-feature.webp) no-repeat center /
+    cover;
+  align-content: end;
+}
+
+/* Processor card */
+.processor-feature {
+  background: url(/images/feature-images/processor-feature-mob.webp) no-repeat
+    center / cover;
+}
+
+/* ================= Card Content ================= */
+
+/* Content container inside card */
+.content {
+  width: 300px;
+}
+
+/* Headings inside cards */
+.content h3,
+.content-grid h3 {
+  margin: 0px 0px 5px 0px;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  line-height: 32.5px;
+}
+
+/* Paragraphs inside cards */
+.content p,
+.content-grid p {
+  line-height: 1.18;
+  font-size: calc(var(--font-body-scale) * 15px);
+}
+
+/* ================= Responsive Styles ================= */
+
+/* --- Tablet (<= 1024px) --- */
+@media (max-width: 1024px) {
+  .card {
+    padding: 40px;
+  }
+}
+
+/* --- Mobile (<= 768px) --- */
+@media (max-width: 768px) {
+  /* Battery card (mobile version) */
+  .battery-feature {
+    height: 245px;
+    align-content: start;
+    background: url(/images/feature-images/battery-feature-mob.webp) no-repeat
+      center / contain;
+    padding: 30px 20px;
+  }
+
+  /* Card text adjustments */
+  .content p {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  /* Mobile backgrounds */
+  .design-feature {
+    background: url(/images/feature-images/design-feature-mob.webp) no-repeat
+      center / contain;
+  }
+
+  .display-feature {
+    background: url(/images/feature-images/display-feature-mob.webp) no-repeat
+      center / contain;
+  }
+
+  .charging-feature {
+    background: url(/images/feature-images/charging-feature-mob.webp) no-repeat
+      center / contain;
+  }
+
+  .processor-feature {
+    background: url(/images/feature-images/processor-feature-mob.webp) no-repeat
+      center / contain;
+  }
+
+  .camera-feature {
+    background: url(/images/feature-images/camera-feature-mob.webp) no-repeat
+      center / contain;
+    align-content: end;
+  }
+
+  /* Grid card sizing */
+  article.card.feature-card-grid {
+    padding: 20px;
+    height: 270px;
+  }
+
+  article.card.feature-card-grid.camera-feature,
+  article.card.feature-card-grid.processor-feature {
+    height: 290px;
+    padding: 20px;
+  }
+}
+
+/* --- Small screens (<= 480px) --- */
+@media (max-width: 480px) {
+  /* Headings & text scaling */
+  .content h3,
+  .content-grid h3 {
+    font-size: 15px;
+    line-height: unset;
+  }
+
+  .content p,
+  .content-grid p {
+    font-size: 13px;
+    line-height: 1.18;
+  }
+
+  /* Full-width text container */
+  .content {
+    width: 100%;
+  }
+}
+
+/* ================= Design Section ================= */
+
+/* --- Main Design Heading --- */
+h1.design-heading {
+  font-size: 80px !important;
+  font-weight: bold;
+  background: linear-gradient(to right, #8db9f4, #b5a8d6, #e8a7a0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  margin-top: 60px;
+}
+
+/* --- Design Section Container --- */
+.design-container {
+  background: url(images/design-section-images/design-section-bg.webp) no-repeat
+    top / contain;
+  height: 1000px;
+  justify-items: center;
+  align-items: center;
+  padding: 50px;
+}
+
+/* --- Inner Content Wrapper --- */
+.design-content {
+  width: 900px;
+}
+
+/* --- Design Subheadings --- */
+h2.design-title {
+  font-size: 42px !important;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+/* --- Design Description Text --- */
+p.design-text {
+  text-align: center;
+}
+
+/* ================= Responsive Design ================= */
+
+/* --- Tablet and Medium Devices --- */
+@media (max-width: 1024px) {
+  .design-content {
+    width: 100%;
+  }
+}
+
+/* --- Mobile Devices (up to 768px) --- */
+@media (max-width: 768px) {
+  h1.design-heading {
+    font-size: 32px !important;
+    margin: 10px 0px;
+  }
+
+  h2.design-title {
+    font-size: 25px !important;
+  }
+
+  .design-container {
+    background: url(images/design-section-images/design-section-bg-mob.webp)
+      no-repeat bottom / contain;
+    height: 660px;
+    justify-items: start;
+    align-items: center;
+    color: #000;
+    padding: 30px 20px;
+    background-color: #5f9cec;
+  }
+}
+
+/* --- Small Mobile Devices (up to 480px) --- */
+@media (max-width: 480px) {
+  p.design-text {
+    font-size: 13px;
+  }
+}
+
+/* 4th section */
+.slider-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+}
+h2.slider-title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+.slider-controls {
+  position: absolute;
+  margin-top: -4%;
+  right: 23%;
+  display: flex;
+  gap: 8px;
+}
+button.slider-btn {
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.slider-box {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+.slider-box img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+.slider-caption {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+  padding: 30px 20px;
+  background: #f9fafb;
+}
+.color-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.dot-blue {
+  background: #1a3faa;
+}
+.dot-peach {
+  background: #f78f7d;
+}
+.dot-mint {
+  background: #b5d2d6;
+}
+.dot-gray {
+  background: #4b4b4b;
+}
+.caption-title {
+  font-size: 18px;
+  margin-bottom: 5px;
+  text-align: left;
+}
+.caption-desc {
+  font-size: 14px;
+  color: #444;
+  text-align: left;
+}
+@media (max-width: 768px) {
+  .slider-controls {
+    position: static;
+    margin: 15px auto 0;
+    justify-content: right;
+    margin-bottom: 20px;
+  }
+  .slider-container {
+    padding: 10px;
+  }
+}
+@media (max-width: 480px) {
+  .caption-title {
+    font-size: 16px;
+  }
+  .caption-desc {
+    font-size: 13px;
+  }
+}
